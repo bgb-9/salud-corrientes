@@ -1,0 +1,9 @@
+id_rango_etario,descripcion
+1,< 1 AÑO
+2,1 - 4 AÑOS
+3,5 - 14 AÑOS
+4,15 - 19 AÑOS
+5,20 - 39 AÑOS
+6,40 - 69 AÑOS
+7,>= 70 AÑOS
+9,NO INFORMADO

@@ -1,0 +1,43 @@
+id_saps,nombre,barrio,direccion,latitud,longitud,tiene_coordenadas
+1,SAP XXI - Cañada Quiroz,Cañada Quiroz,R.P.Nº 3 Km,-27.54296146,-58.73625504,True
+2,SAP XII - Bº Esperanza,Esperanza,"114 Viviendas - Mz B - Calle 2, entre 4 y 5",-27.54399482,-58.7854203,True
+3,SAP XVII - Bº Parque Cadenas Norte,Parque Cadenas,Ruta 5 - Parque Cadenas Norte S/N,-27.49082342,-58.75115999,True
+4,SAP XXVIII - Dr. De Los Reyes Vidal,Santa Rita,BArrio Santa Rita - Calle perez Rueda S/N,-27.49254749,-58.76422892,True
+5,SAPS XXVII - Dr. Juan Carlos Benitez Suarez,Lomas,Bº Flier - Mza 17 casa 2,-27.48446286,-58.76764968,True
+6,SAP I - Dr. G. Rawson,San Geronimo,Av. Pdte. Dr. Raul Alfonsin y Av. Laprida Narciso,-27.47650404,-58.78834049,True
+7,SAP XXIII - Dr. Chercoff,Yecoha,Ruta 12 - Km 10,-27.42939456,-58.71708636,True
+8,SAP XV - Dr. Semper,Victor Colas,Argerich y Calle Nº 41,-27.45962589,-58.78254314,True
+9,SAP XIV - Dr. M. Gonzales,Lomas del Mirador,Sicilia y Linares,-27.45708551,-58.79079165,True
+10,SAP III - Bº Anahí,Anahi,Cristo Obrero Nº 310,-27.46411563,-58.79835112,True
+11,SAP VI - Bº Pujol,Pujol,Av. Armenia y Yerbal,-27.46746156,-58.80593631,True
+12,SAP V - Bº Quinta Ferre,Quinta Ferré,Zacarias Sanches Nº 300,-27.46306146,-58.80677405,True
+13,SAP IV - Bº Itatí,Itatí,Amado Bompland Nº 100,-27.46276354,-58.80930089,True
+14,SAP XXXV - Bº Cichero,Chichero,Spano entre Velez Sarsfield y Sgto. Del Estero,-27.4581755,-58.81800217,True
+15,SAP II - Villa García,Villa García,Pje. Paris Nº 4000,-27.4780482,-58.80254484,True
+16,SAP XI - Bº Villa Chiquita,Villa Chiquita,Pirovano Nº 1988,-27.48414216,-58.80606243,True
+17,SAP XXXVII - Bº Guemes,Guemes,Gascon entre Las Heras y Lamadrid,-27.48620707,-58.79676184,True
+18,SAP VII - Bº San Marcos,San Marcos,Roque Perez S/N,-27.48890657,-58.822715,True
+19,SAP XIX - Bº Primera Junta,Primera Junta,Ntra. Sra. de la Asuncion y Ex. Vias,-27.49072157,-58.81836319,True
+20,SAP X - Dr. Korimblum,Ongay,Guemes y Berazategui,-27.49632494,-58.81055046,True
+21,SAP XX - Dr. A. Malvido,Pirayui,Suecia S/N,-27.50464544,-58.78250229,True
+22,SAP XXVI - Dr. Santiago Lorenzo,Nuevo,Ramos Mejia y Tupac Amaru,-27.50055293,-58.79264367,True
+23,SAP XXV - Dr. Lifchitz,San Antonio Este,Roldan Belizario y Calle N° 482,-27.50794631,-58.80528973,True
+24,SAP IX - Dr. M. Casusso,San Antonio,Avenida Alta Gracia y Los Tobas,-27.50787402,-58.81319247,True
+25,SAP XXXI - Bº Río Parana,Rio Paraná,Mocoretá S/N,-27.51523488,-58.82874728,True
+26,SAP VIII - Dr. Rossi Candia,Independencia,Dr. L.F. Leloir y Calle Nº 459,-27.50352626,-58.82997888,True
+27,SAPS XXIX - Bº Santa Marta,3 de Abril,Av. Jose Vidal S/N,-27.50250427,-58.84185386,True
+28,SAP XXX - Dr. Calmanash,Quilmes,Ortiz de Zarate Nº 3400,-27.49443868,-58.84715096,True
+29,SAP XXXIII - Dr. Blugerman,Virgen de los Dolores,"Monte de Oca S/N, casi Gutnisky",-27.48884049,-58.85220469,True
+30,SAPS XXXIV - Galván,Galvan,Av. Alberdi y Pizarro,-27.48574976,-58.84686226,True
+31,SAP XXXIII - Dr. Sussini,Pedro Ferré,3 de Abril y Chaco,-27.47396597,-58.84761267,True
+32,SAP XXXVI- Centro de Vacunación,Deportes,Av. Costanera Gral San Martin y Salta,-27.4613978,-58.83843468,True
+33,SAPS XXIV- Mauricio Open,Paraje Perichon (Aeropuerto),Ruta 12 Km 8  (Control Policial),-27.44722452,-58.74969161,True
+34,SAP XIII - Bº Santa Margarita,Santa Margarita,Barrio Santa Margarita (frente entrada a puente pexoa),-27.53636935,-58.76121992,True
+35,SAPS XVIII - Bº Sapucay,Barrio Sapucay,Barrio Sapucay - Calle N° 564 y Calle N° 563,-27.49037843,-58.73901496,True
+37,SAPS XVI - Paso Martinez,Paso Martinez,Barrio Paso Martinez,-27.51646785,-58.6582003,True
+38,SAPS SANTA CATALINA,SANTA CATALINA,ABELARDO HECTOR DIMOTTA Y RAMON SIXTO RIOS,-27.52615411,-58.80407287,True
+101,DR. BENJAMIN SERRANO,,,,,False
+102,DR. FLIER,,,,,False
+103,DR. PIRCHI,,,,,False
+104,MARCELINO VERA,,,,,False
+900,OPERATIVOS TERRITORIALES,,,,,False

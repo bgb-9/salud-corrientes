@@ -1,0 +1,55 @@
+Título: Análisis de la Atención Primaria de Salud en la Ciudad de Corrientes: de los datos abiertos a un tablero de indicadores en la nube
+
+Enunciado:
+
+La Secretaría de Salud de la Municipalidad de Corrientes publica en su Portal de Datos Abiertos información sobre la actividad de los Servicios de Atención Primaria de la Salud (SAPS): consultas médicas, consultas por patología (CIE-10), atenciones odontológicas, prácticas de enfermería y vacunación. En total son más de 230.000 registros entre 2020 y 2026.
+
+El proyecto toma esos datos públicos (al 04/12/2026), los limpia y los organiza en una base de datos relacional normalizada en PostgreSQL. Esa base sirve como origen para construir un modelo analítico en estrella, con hechos por área de atención y dimensiones compartidas de tiempo, SAPS, rango etario y sexo.
+
+Sobre el modelo analítico se desarrolla un tablero en Metabase con indicadores para la gestión sanitaria del municipio:
+
+volumen de atención por SAPS y por período;
+patologías más frecuentes y su estacionalidad;
+vacunación por tipo y por centro;
+perfil de los pacientes por edad y sexo;
+distribución territorial de la demanda.
+
+La solución se despliega en AWS con Docker, para que el tablero se pueda consultar desde internet.
+
+Objetivo: convertir datos públicos dispersos y con problemas de calidad en información confiable y fácil de consultar, que apoye la toma de decisiones en la atención primaria de la salud de la ciudad.
+
+
+
+Modelo 
+
+Tablas de Catálogos:**
+ `saps`,
+ `servicio`,
+ `rango_etario`,
+ `sexo`,
+ `grupo_patologia`,
+ `patologia`,
+ `prestacion_odontologica`,
+ `prestacion_enfermeria`,
+ `vacuna`.
+
+Relación N:N:** `saps_servicio` (un SAPS ofrece muchos servicios; un servicio está en muchos SAPS).
+
+Tablas de Hechos (registros de actividad):** 
+ `consulta_patologia`,
+ `consulta_medica`,
+ `consulta_odontologica`,
+ `practica_enfermeria`,
+ `inmunizacion`. 
+
+Cada uno tiene una clave propia (`id_...`) y FK a sus catálogos.
+
+| Hecho 	        | Claves foráneas 						   			      |Granularidad fecha|
+
+| consulta_patologia    | id_saps, codigo_cie10 → patologia, id_rango_etario, id_sexo      			      | mensual |
+| consulta_medica       | id_saps, id_servicio, id_rango_etario, id_sexo 		  			      | mensual |
+| consulta_odontologica | id_saps, id_servicio, codigo_prestacion → prestacion_odontologica, id_rango_etario, id_sexo | diaria/mensual |
+| practica_enfermeria   | id_saps, id_servicio, id_prestacion_enfermeria                   			      | mensual (algunas diarias) |
+| inmunizacion		| id_saps, id_vacuna 									      | mensual |
+
+> Para análisis que crucen áreas, trabajar a nivel **mes**.
